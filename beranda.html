@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Web Budgeting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>Halo, <span id="namaUser">Sobat</span>! 👋</h1>
+            <p id="statusPendapatan">Memuat data keuangan...</p>
+        </header>
+
+        <div class="wishlist-card" id="wishlistWidget" style="display: none;">
+            <h3>🎯 Target Bulan Ini: <span id="namaWishlist">Nama Barang</span></h3>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="wishlistProgress"></div>
+                </div>
+            </div>
+            <p class="progress-text"><span id="uangTerkumpul">Rp 0</span> / <span id="targetUang">Rp 0</span> (<span id="persenTerkumpul">0%</span>)</p>
+            <p id="pesanWishlist" style="font-size: 13px; margin-top: 10px; color: #7f8c8d;"></p>
+        </div>
+
+        <div class="menu-grid">
+            <a href="budgeting.html" class="menu-card">
+                <h3>💰 Setup Budgeting</h3>
+                <p>Atur pemasukan, pengeluaran, dan target tabunganmu di sini.</p>
+            </a>
+            <a href="kalender.html" class="menu-card">
+                <h3>📅 Kalender Transaksi</h3>
+                <p>Catat pengeluaran dan pemasukan harianmu.</p>
+            </a>
+            <a href="analisis.html" class="menu-card">
+                <h3>📊 Analisis Keuangan</h3>
+                <p>Lihat grafik kemana saja uangmu pergi bulan ini.</p>
+            </a>
+            <a href="riwayat.html" class="menu-card">
+                <h3>📋 Riwayat Transaksi</h3>
+                <p>Lihat mutasi, cek detail, atau hapus pengeluaran yang salah input.</p>
+            </a>
+        </div>
+    </div>
+
+    <script src="beranda.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalender Transaksi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <div class="summary-card">
+            <h2>Ringkasan Bulan Ini</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <span>Pendapatan</span>
+                    <h3 id="displayPendapatan">Rp 0</h3>
+                </div>
+                <div class="summary-item">
+                    <span>Pengeluaran</span>
+                    <h3 id="displayPengeluaran">Rp 0</h3>
+                </div>
+                <div class="summary-item">
+                    <span>Sisa Uang</span>
+                    <h3 id="displaySisa">Rp 0</h3>
+                </div>
+            </div>
+            <p id="pesanSistem" class="system-message"></p>
+        </div>
+
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <h2 id="bulanTahun">Bulan Tahun</h2>
+            </div>
+            <div class="calendar-grid-header">
+                <div>Min</div><div>Sen</div><div>Sel</div><div>Rab</div><div>Kam</div><div>Jum</div><div>Sab</div>
+            </div>
+            <div class="calendar-grid" id="calendarDays">
+                </div>
+        </div>
+        
+        <a href="beranda.html" class="btn-back">Kembali ke Beranda</a>
+    </div>
+
+    <div id="modalTransaksi" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h3 id="tanggalTerpilih">Tambah Transaksi</h3>
+            
+            <form id="formTransaksi">
+                <div class="input-group">
+                    <label>Jenis Transaksi</label>
+                    <select id="jenisTransaksi">
+                        <option value="pengeluaran">Pengeluaran (-)</option>
+                        <option value="pemasukan">Pemasukan (+)</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label>Kategori (Khusus Pengeluaran)</label>
+                    <select id="kategoriTransaksi">
+                        <option value="pokok">Kebutuhan Pokok (Makan, Kos, Bensin, dll)</option>
+                        <option value="keinginan">Keinginan / Hiburan (Nongkrong, Jajan)</option>
+                        <option value="lainnya">Lain-lain</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Nominal (Rp)</label>
+                    <input type="text" id="nominalTransaksi" placeholder="Contoh: 50000" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Keterangan</label>
+                    <input type="text" id="keteranganTransaksi" placeholder="Contoh: Beli makan siang" required>
+                </div>
+                
+                <button type="submit" class="btn-submit">Simpan Transaksi</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="kalender.js"></script>
+</body>
+</html>

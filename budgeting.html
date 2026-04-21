@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Budgeting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <div class="onboarding-container" style="max-width: 600px; margin: 0 auto;">
+        <div class="header">
+            <h1>Rencana Keuangan 📝</h1>
+            <p>Yuk, petakan uangmu bulan ini agar lebih terarah.</p>
+        </div>
+
+        <form id="budgetingForm">
+            <div class="input-group">
+                <label for="profesi">Profesi / Pekerjaan saat ini</label>
+                <input type="text" id="profesi" placeholder="Contoh: Mahasiswa, Karyawan, Freelancer..." required>
+            </div>
+
+            <div class="input-group">
+                <label for="pemasukanBulanIni">Pendapatan 1 Bulan (Rp)</label>
+                <input type="teks" id="pemasukanBulanIni" placeholder="Bisa diisi atau dibiarkan kosong">
+            </div>
+
+            <div class="input-group">
+                <label for="pengeluaranBulanIni">Estimasi Pengeluaran Pokok 1 Bulan (Rp)</label>
+                <input type="text" id="pengeluaranBulanIni" placeholder="Boleh dikosongkan jika belum tahu">
+                <small>Kosongkan jika ingin sistem melacak dan menghitung otomatis pengeluaran pokokmu di bulan pertama ini.</small>
+            </div>
+
+            <div class="input-group">
+                <label for="wishlist">Mau beli apa bulan ini? (Opsional)</label>
+                <input type="text" id="wishlist" placeholder="Misal: Sepatu baru, Bayar SPP...">
+            </div>
+
+            <div class="input-group">
+                <label for="hargaWishlist">Berapa target harganya? (Rp)</label>
+                <input type="text" id="hargaWishlist" placeholder="Contoh: 300000">
+            </div>
+
+            <div class="input-group">
+                <label>Apakah mau menabung bulan ini?</label>
+                <select id="mauNabung">
+                    <option value="ya">Ya, pastinya!</option>
+                    <option value="tidak">Belum dulu</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Apakah mau alokasi untuk Dana Darurat?</label>
+                <select id="danaDarurat">
+                    <option value="ya">Ya, penting banget!</option>
+                    <option value="tidak">Bulan depan saja</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Simpan & Buka Kalender</button>
+            <a href="beranda.html" style="display: block; text-align: center; margin-top: 15px; color: #7f8c8d; text-decoration: none; font-size: 14px;">Kembali ke Beranda</a>
+        </form>
+    </div>
+
+    <script src="budgeting.js"></script>
+</body>
+</html>
